@@ -1,1 +1,0 @@
-The OSCLoader WIKI can be found on the official [Discord Server](https://discord.gg/jTtw7PRgHu)!
